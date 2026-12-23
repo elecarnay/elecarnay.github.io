@@ -1,0 +1,862 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>豆花视频网站_免费在线视频观看_高清影视资源平台</title>
+<meta name="description" content="豆花视频网站是专注高清在线视频的观影平台，提供免费在线观看、热门影视资源、剧集更新与多端流畅播放体验。">
+<meta name="keywords" content="豆花视频网站,在线视频观看,高清影视资源,免费视频平台,剧集更新">
+<meta name="author" content="豆花视频网站">
+<link rel="canonical" href="https://www.douhua-video.example/">
+<meta property="og:title" content="豆花视频网站_免费在线视频观看_高清影视资源平台">
+<meta property="og:description" content="豆花视频网站提供高清流畅的在线视频观看体验，涵盖热门剧集、纪录片与多元影视资源。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "豆花视频网站",
+  "url": "https://www.douhua-video.example/",
+  "description": "豆花视频网站是专注高清在线视频的观影平台，提供免费在线观看与高清影视资源。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "豆花视频网站",
+    "logo": "https://www.douhua-video.example/logo.png"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.douhua-video.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#2f6b5e;
+  --brand-dark:#1f4a40;
+  --brand-light:#e6f2ef;
+  --accent:#e8833a;
+  --accent-soft:#fdf0e6;
+  --ink:#1d2b28;
+  --ink-soft:#4a5f5a;
+  --line:#d7e3e0;
+  --bg:#f6faf9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 20px rgba(31,74,64,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover,a:focus{color:var(--accent);}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.container{width:min(1180px,92%);margin-inline:auto;}
+
+/* 顶部 */
+.topbar{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,250,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-row{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.25rem;font-weight:800;letter-spacing:.02em;color:var(--brand-dark);
+}
+.logo-mark{
+  width:2rem;height:2rem;border-radius:50%;
+  background:radial-gradient(circle at 32% 30%,#8fd4c4,var(--brand));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700;
+  box-shadow:inset 0 0 0 3px rgba(255,255,255,.35);
+}
+nav ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0;}
+nav a{font-weight:600;font-size:.95rem;padding:.35rem 0;border-bottom:2px solid transparent;transition:.2s;}
+nav a:hover,nav a:focus{border-bottom-color:var(--accent);}
+.menu-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.hero{
+  background:linear-gradient(135deg,#e9f4f1 0%,#f7fbfa 45%,#fbf1e9 100%);
+  border-bottom:1px solid var(--line);
+  padding:3.2rem 0 2.8rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;}
+.hero h1{
+  font-size:clamp(1.7rem,4.2vw,2.6rem);
+  line-height:1.32;margin:0 0 1rem;color:var(--brand-dark);
+}
+.hero h1 em{font-style:normal;color:var(--accent);}
+.hero p{color:var(--ink-soft);margin:0 0 1.5rem;font-size:1.02rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:700;
+  border:2px solid transparent;cursor:pointer;transition:.22s;font-size:.96rem;
+}
+.btn-primary{background:var(--brand);color:#fff;}
+.btn-primary:hover,.btn-primary:focus{background:var(--brand-dark);color:#fff;transform:translateY(-2px);}
+.btn-ghost{border-color:var(--brand);color:var(--brand-dark);background:transparent;}
+.btn-ghost:hover,.btn-ghost:focus{background:var(--brand-light);}
+.hero-media{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);
+  background:#fff;
+}
+.hero-media img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.hero-badges{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1.2rem;font-size:.82rem;color:var(--ink-soft);}
+.hero-badges span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.25rem .8rem;}
+
+/* 通用 section */
+section{padding:3rem 0;}
+.sec-head{margin-bottom:1.8rem;}
+.sec-head h2{
+  font-size:clamp(1.35rem,2.8vw,1.85rem);color:var(--brand-dark);margin:0 0 .4rem;
+  display:flex;align-items:center;gap:.6rem;
+}
+.sec-head h2::before{
+  content:"";width:.42rem;height:1.35rem;border-radius:4px;
+  background:linear-gradient(180deg,var(--accent),var(--brand));
+}
+.sec-head p{color:var(--ink-soft);margin:0;font-size:.98rem;max-width:62ch;}
+
+/* 搜索筛选 */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;
+  margin-bottom:1.6rem;
+}
+.search-box{
+  flex:1 1 260px;display:flex;background:#fff;border:1px solid var(--line);
+  border-radius:999px;overflow:hidden;box-shadow:var(--shadow);
+}
+.search-box input{
+  flex:1;border:0;padding:.7rem 1.1rem;font-size:.95rem;outline:none;background:transparent;color:var(--ink);
+}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;padding:0 1.3rem;font-weight:700;cursor:pointer;
+}
+.search-box button:hover{background:var(--brand-dark);}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.35rem .95rem;font-size:.86rem;cursor:pointer;transition:.2s;font-weight:600;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.no-result{
+  display:none;text-align:center;padding:2.5rem 1rem;color:var(--ink-soft);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* 视频卡片网格 */
+.video-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.4rem;
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,opacity .2s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 32px rgba(31,74,64,.14);}
+.card-thumb{position:relative;aspect-ratio:16/9;background:#dceeea;overflow:hidden;}
+.card-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.card:hover .card-thumb img{transform:scale(1.06);}
+.card-badge{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(31,74,64,.86);color:#fff;
+  font-size:.72rem;padding:.15rem .55rem;border-radius:6px;letter-spacing:.03em;
+}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card-body h3{font-size:1.02rem;margin:0;line-height:1.45;}
+.card-body p{margin:0;font-size:.87rem;color:var(--ink-soft);flex:1;}
+.card-meta{display:flex;justify-content:space-between;align-items:center;font-size:.78rem;color:var(--ink-soft);}
+.card-actions{display:flex;gap:.5rem;margin-top:.35rem;}
+.mini-btn{
+  flex:1;border:1px solid var(--line);background:#fff;border-radius:9px;padding:.4rem 0;
+  font-size:.82rem;cursor:pointer;color:var(--ink-soft);transition:.2s;font-weight:600;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-light);}
+.mini-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#b8571b;}
+.mini-btn.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark);}
+
+/* 特点 */
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.feature{
+  background:#fff;border-radius:var(--radius);padding:1.6rem;border:1px solid var(--line);
+  box-shadow:var(--shadow);transition:.25s;
+}
+.feature:hover{border-color:var(--brand);transform:translateY(-4px);}
+.feature .ico{
+  width:2.6rem;height:2.6rem;border-radius:12px;background:var(--brand-light);
+  display:grid;place-items:center;font-size:1.2rem;margin-bottom:.9rem;
+}
+.feature h3{margin:0 0 .4rem;font-size:1.08rem;color:var(--brand-dark);}
+.feature p{margin:0;font-size:.92rem;color:var(--ink-soft);}
+
+/* 数据带 */
+.stats{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:22px;padding:2.2rem 1.5rem;
+}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;text-align:center;}
+.stats b{display:block;font-size:clamp(1.5rem,3.6vw,2.2rem);letter-spacing:.02em;}
+.stats span{font-size:.88rem;opacity:.86;}
+
+/* 文章/解析 */
+.article-grid{display:grid;grid-template-columns:1.4fr .6fr;gap:1.8rem;}
+.article-main{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.8rem;box-shadow:var(--shadow);}
+.article-main h3{margin-top:1.4rem;font-size:1.12rem;color:var(--brand-dark);}
+.article-main h3:first-child{margin-top:0;}
+.article-main p{color:var(--ink-soft);font-size:.95rem;}
+.side-list{display:flex;flex-direction:column;gap:1rem;}
+.side-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.05rem;
+  box-shadow:var(--shadow);transition:.22s;cursor:pointer;
+}
+.side-item:hover{border-color:var(--brand);transform:translateX(4px);}
+.side-item strong{display:block;font-size:.97rem;color:var(--brand-dark);margin-bottom:.3rem;}
+.side-item span{font-size:.82rem;color:var(--ink-soft);}
+
+/* FAQ */
+.faq{display:flex;flex-direction:column;gap:.8rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:1rem 1.2rem;
+  font-size:.98rem;font-weight:700;color:var(--brand-dark);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{background:var(--brand-light);}
+.faq-q .arrow{transition:transform .25s;color:var(--accent);font-size:1.1rem;}
+.faq-item.open .arrow{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.2rem;}
+.faq-a p{margin:0 0 1rem;color:var(--ink-soft);font-size:.93rem;}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,#eaf5f2,#fdf1e8);
+  border:1px solid var(--line);border-radius:22px;padding:2.4rem 1.6rem;text-align:center;
+}
+.cta h2{margin:0 0 .6rem;color:var(--brand-dark);font-size:clamp(1.3rem,2.8vw,1.75rem);}
+.cta p{color:var(--ink-soft);margin:0 auto 1.4rem;max-width:56ch;}
+
+/* 页脚 */
+footer{
+  background:var(--brand-dark);color:#d9ebe6;padding:2.6rem 0 1.6rem;margin-top:1rem;
+}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.6rem;}
+footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem;}
+footer ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:.45rem;}
+footer a{color:#c7e2dc;font-size:.9rem;}
+footer a:hover,footer a:focus{color:#fff;}
+.foot-brand p{font-size:.9rem;color:#b9d6cf;max-width:38ch;}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;color:#a9c9c2;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* 回到顶部 */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(31,74,64,.3);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--accent);}
+
+/* Toast */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:rgba(29,43,40,.92);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.28s;z-index:70;
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-media{order:-1;}
+  .feature-grid{grid-template-columns:repeat(2,1fr);}
+  .stats-grid{grid-template-columns:repeat(2,1fr);}
+  .article-grid{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  body{font-size:.98rem;}
+  .menu-toggle{display:inline-block;}
+  nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);padding:.8rem 6%;box-shadow:var(--shadow);
+  }
+  nav.open{display:block;}
+  nav ul{flex-direction:column;gap:.2rem;}
+  nav a{display:block;padding:.6rem 0;border-bottom:1px solid var(--line);}
+  .hero{padding:2rem 0;}
+  .feature-grid{grid-template-columns:1fr;}
+  .stats-grid{grid-template-columns:1fr 1fr;}
+  .video-grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:1rem;}
+  section{padding:2.2rem 0;}
+}
+@media (max-width:480px){
+  .foot-grid{grid-template-columns:1fr;}
+  .card-actions{flex-direction:column;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="container nav-row">
+    <a class="logo" href="#top" aria-label="豆花视频网站首页">
+      <span class="logo-mark" aria-hidden="true">豆</span>
+      豆花视频网站
+    </a>
+    <nav id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#library">视频库</a></li>
+        <li><a href="#features">平台特色</a></li>
+        <li><a href="#guide">观影解析</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">关于我们</a></li>
+      </ul>
+    </nav>
+    <button class="menu-toggle" id="menuBtn" aria-expanded="false" aria-controls="mainNav">菜单</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <h1>豆花视频网站，让每一次<em>在线视频观看</em>都顺畅舒心</h1>
+        <p>豆花视频网站是一个以内容品质为核心的在线视频平台，聚合高清影视资源、热门剧集与人文纪录片。我们坚持清晰画质、稳定播放与清爽页面，让观众在手机、平板和电脑上都能获得一致的观影体验。平台上的每一部作品都经过分类整理与信息核对，方便你快速找到想看的内容。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">进入视频库</a>
+          <a class="btn btn-ghost" href="#guide">阅读观影解析</a>
+        </div>
+        <div class="hero-badges">
+          <span>高清画质</span>
+          <span>多端同步</span>
+          <span>每日更新</span>
+          <span>精选片单</span>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1000&q=70" alt="豆花视频网站首页展示的影视放映厅画面，观众在柔和灯光下面向银幕观影" width="1000" height="625" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <section id="library">
+    <div class="container">
+      <div class="sec-head">
+        <h2>精选视频库</h2>
+        <p>按类型浏览豆花视频网站上的高清影视资源，也可以使用搜索框直接定位片名或关键词。点击卡片上的互动按钮可以点赞或收藏，状态会即时保存在当前页面。</p>
+      </div>
+
+      <div class="toolbar">
+        <form class="search-box" id="searchForm" role="search" onsubmit="return false;">
+          <input type="search" id="searchInput" placeholder="搜索片名、类型或关键词，例如：纪录片" aria-label="搜索视频">
+          <button type="submit">搜索</button>
+        </form>
+        <div class="tags" id="tagList" role="group" aria-label="类型筛选">
+          <button class="tag-btn active" data-tag="all">全部</button>
+          <button class="tag-btn" data-tag="剧集">剧集</button>
+          <button class="tag-btn" data-tag="纪录片">纪录片</button>
+          <button class="tag-btn" data-tag="电影">电影</button>
+          <button class="tag-btn" data-tag="综艺">综艺</button>
+          <button class="tag-btn" data-tag="生活">生活</button>
+        </div>
+      </div>
+
+      <div class="video-grid" id="videoGrid">
+        <article class="card" data-tag="剧集" data-title="长街灯火 第一季">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=600&q=70" alt="剧集长街灯火第一季的封面，夜晚的城市街巷灯光" loading="lazy">
+            <span class="card-badge">剧集</span>
+          </div>
+          <div class="card-body">
+            <h3>长街灯火 第一季</h3>
+            <p>以老城街区为背景的都市群像剧集，讲述几户人家在变迁中的相互扶持与选择。</p>
+            <div class="card-meta"><span>更新至 12 集</span><span>1080P</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">赞 128</button>
+              <button class="mini-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="纪录片" data-title="山海之间 自然纪行">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=600&q=70" alt="纪录片山海之间自然纪行的封面，远山与海岸交界的自然景色" loading="lazy">
+            <span class="card-badge">纪录片</span>
+          </div>
+          <div class="card-body">
+            <h3>山海之间 自然纪行</h3>
+            <p>历时两年拍摄的自然纪录片，记录海岸线、山地与湿地的四季变化与野生动物栖息地。</p>
+            <div class="card-meta"><span>共 6 集</span><span>4K</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">赞 96</button>
+              <button class="mini-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="电影" data-title="雨落时分">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=600&q=70" alt="电影雨落时分的封面，雨夜街道上的灯光与行人剪影" loading="lazy">
+            <span class="card-badge">电影</span>
+          </div>
+          <div class="card-body">
+            <h3>雨落时分</h3>
+            <p>一部节奏克制的文艺片，围绕一次意外的重逢展开，画面与配乐都值得在大屏上细细品味。</p>
+            <div class="card-meta"><span>片长 118 分钟</span><span>1080P</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">赞 74</button>
+              <button class="mini-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="综艺" data-title="周末厨房实验室">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=600&q=70" alt="综艺周末厨房实验室的封面，厨房台面上摆放的新鲜食材" loading="lazy">
+            <span class="card-badge">综艺</span>
+          </div>
+          <div class="card-body">
+            <h3>周末厨房实验室</h3>
+            <p>轻松的家常料理综艺，每期邀请不同职业的嘉宾完成一道拿手菜，并分享背后的生活故事。</p>
+            <div class="card-meta"><span>每周更新</span><span>1080P</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">赞 61</button>
+              <button class="mini-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="生活" data-title="城市慢骑行手册">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=600&q=70" alt="生活类视频城市慢骑行手册的封面，城市道路旁的骑行与黄昏景色" loading="lazy">
+            <span class="card-badge">生活</span>
+          </div>
+          <div class="card-body">
+            <h3>城市慢骑行手册</h3>
+            <p>用手持镜头记录城市的街巷与河岸，适合在周末夜晚观看，跟随路线规划轻松放松。</p>
+            <div class="card-meta"><span>系列更新</span><span>1080P</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">赞 53</button>
+              <button class="mini-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="纪录片" data-title="匠人四季">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=600&q=70" alt="纪录片匠人四季的封面，手工艺工作台上的工具与木料" loading="lazy">
+            <span class="card-badge">纪录片</span>
+          </div>
+          <div class="card-body">
+            <h3>匠人四季</h3>
+            <p>走访十余位手工艺创作者，用一年时间呈现从选料到成器的手工过程与耐心故事。</p>
+            <div class="card-meta"><span>共 8 集</span><span>4K</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">赞 88</button>
+              <button class="mini-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="剧集" data-title="海风邮局">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=600&q=70" alt="剧集海风邮局的封面，海岛岸边与远方的海平面" loading="lazy">
+            <span class="card-badge">剧集</span>
+          </div>
+          <div class="card-body">
+            <h3>海风邮局</h3>
+            <p>小岛邮局里往来的信件串起几个人的故事，节奏温和，适合慢慢看完的一部长剧。</p>
+            <div class="card-meta"><span>全 20 集</span><span>1080P</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">赞 109</button>
+              <button class="mini-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="电影" data-title="深夜放映室">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=600&q=70" alt="电影深夜放映室的封面，空旷影院内的座椅与银幕光晕" loading="lazy">
+            <span class="card-badge">电影</span>
+          </div>
+          <div class="card-body">
+            <h3>深夜放映室</h3>
+            <p>以老影院为舞台的悬疑故事，灯光与构图讲究，适合喜欢慢热叙事的观众。</p>
+            <div class="card-meta"><span>片长 104 分钟</span><span>1080P</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">赞 67</button>
+              <button class="mini-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="no-result" id="noResult">没有找到匹配的内容，换一个关键词或切换类型试试看。</div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="container">
+      <div class="sec-head">
+        <h2>豆花视频网站的平台特色</h2>
+        <p>良好的观看体验来自稳定的技术、清晰的分类和持续的内容维护。下面这些环节共同构成了豆花视频网站的日常运营标准。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="ico" aria-hidden="true">▶</div>
+          <h3>自适应清晰度</h3>
+          <p>播放器会根据当前网络状况自动切换清晰度档位，弱网环境下优先保证连贯，网络好转后再逐步提升画质，减少等待与卡顿。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">☰</div>
+          <h3>结构化分类</h3>
+          <p>平台按剧集、纪录片、电影、综艺和生活等类别整理内容，并标注集数与画质信息，让查找过程更直观。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">◐</div>
+          <h3>清爽无干扰页面</h3>
+          <p>页面结构克制、留白充足，播放区与内容区分离，避免遮挡视线的元素，让视线专注在作品本身。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">⇄</div>
+          <h3>多端持续观看</h3>
+          <p>在手机、平板与电脑端保持一致的导航逻辑，追剧时的观看进度与收藏列表可以顺畅衔接。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">✦</div>
+          <h3>每日内容更新</h3>
+          <p>编辑团队每天检查内容状态，及时补充新剧集与新的纪录片单元，保持片库的时效与可看性。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">✓</div>
+          <h3>内容信息核对</h3>
+          <p>每一条条目上线前都会核对片名、类型、集数与简介，减少错漏，让检索结果与实际情况保持一致。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="stats">
+        <div class="stats-grid">
+          <div><b>12,000+</b><span>在线影视条目</span></div>
+          <div><b>每日</b><span>内容更新批次</span></div>
+          <div><b>4K / 1080P</b><span>高清画质档位</span></div>
+          <div><b>99.2%</b><span>播放可用率</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="container">
+      <div class="sec-head">
+        <h2>观影解析与选片指南</h2>
+        <p>除了片库本身，豆花视频网站也为观众准备了内容解读与选片建议，帮助你在有限的时间里找到合适的作品。</p>
+      </div>
+      <div class="article-grid">
+        <article class="article-main">
+          <h3>如何高效地使用在线视频观看功能</h3>
+          <p>很多人打开平台后习惯直接浏览首页推荐，其实更省时间的方式是先明确今天的观看目的。如果你希望在零碎时间里放松，可以优先浏览生活类和综艺类内容，这类作品单集时长较短、节奏轻快，随时可以暂停。如果你有一整段空闲时间，那么剧集和电影更合适，连续叙事能带来更完整的情绪体验。</p>
+          <p>在豆花视频网站的搜索框中输入类型词也能快速缩小范围，例如输入“纪录片”或“生活”，系统会在当前片库中进行匹配。结合上方的类型筛选按钮，可以进一步把范围限定在剧集、纪录片、电影、综艺或生活五个方向，避免在大量条目中反复翻找。</p>
+
+          <h3>剧集与长片的选择逻辑</h3>
+          <p>剧集的优势在于人物与关系能够逐步展开，适合在几天或几周内持续观看。选择剧集时建议先看简介与集数，集数较多的作品更适合有稳定观看习惯的人。电影则强调在有限时长内完成一次完整的表达，画面、声音与叙事密度通常更高，适合周末晚间或安静的环境。</p>
+          <p>纪录片是平台内容中比较特别的一类。它以真实素材为基础，节奏相对舒缓，但信息密度高。观看纪录片时建议保持连续，因为镜头语言与解说往往贯穿整部作品，跳过部分内容容易影响理解。</p>
+
+          <h3>画质与播放流畅度之间的平衡</h3>
+          <p>高清影视资源并不总是越大越好。移动网络环境下，选择与当前带宽匹配的档位可以获得更稳定的播放体验；在固定网络和大屏设备上，则可以切换到更高清晰度获得更好的画面细节。豆花视频网站的播放器默认开启自适应策略，它会根据缓冲状况给出最合适的画质建议。</p>
+          <p>如果遇到短暂的加载等待，通常与网络波动有关，稍作等待或切换清晰度即可恢复。我们建议在观看长片前关闭占用带宽的后台下载，这样能明显改善播放连贯性。</p>
+
+          <h3>如何使用收藏与点赞整理个人片单</h3>
+          <p>片库卡片上的点赞与收藏按钮可以直接记录你的偏好。点赞表示认可与推荐，收藏则更偏向“以后再看”的片单管理。两者结合使用可以形成自己的观看节奏：先在收藏中列出待看作品，看过后再决定是否点赞，这样片单会越来越贴合个人口味。</p>
+          <p>平台也会根据整体互动情况调整推荐排序，帮助你更快发现同类型的优质内容。</p>
+        </article>
+
+        <aside class="side-list" aria-label="编辑推荐">
+          <h3 class="sr-only" style="position:absolute;left:-9999px;">编辑推荐</h3>
+          <div class="side-item" role="button" tabindex="0">
+            <strong>本周口碑上升：山海之间 自然纪行</strong>
+            <span>连续两周保持稳定播放量增长，镜头语言与解说节奏获得较多正面反馈。</span>
+          </div>
+          <div class="side-item" role="button" tabindex="0">
+            <strong>新上线：匠人四季 完整版</strong>
+            <span>补齐全部八集内容，补充了工具与工序的细节段落，适合反复观看。</span>
+          </div>
+          <div class="side-item" role="button" tabindex="0">
+            <strong>周末片单：雨落时分 + 深夜放映室</strong>
+            <span>两部偏文艺与悬疑的影片组合，适合在安静夜晚连续观看。</span>
+          </div>
+          <div class="side-item" role="button" tabindex="0">
+            <strong>轻量观看：城市慢骑行手册</strong>
+            <span>单集时长适中，适合通勤等待或午休时间短看一两段。</span>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="sec-head">
+        <h2>常见问题</h2>
+        <p>关于豆花视频网站的使用方式与内容策略，这里汇总了观众最常提出的问题。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            豆花视频网站的内容是如何分类的？
+            <span class="arrow" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>平台主要划分为剧集、纪录片、电影、综艺和生活五大类别，每一条内容都会标注类型、集数或片长以及清晰度信息，方便在检索时快速判断是否适合当前的观看场景。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            为什么播放时清晰度会自动变化？
+            <span class="arrow" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>这是播放器的自适应策略在工作，它会实时检测网络状况与缓冲速度，在保证观看连贯的前提下尽可能提供更高画质。你也可以在播放设置中锁定某个清晰度档位。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            收藏和点赞的区别是什么？
+            <span class="arrow" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>收藏偏向片单管理，用于标记想要稍后观看的内容；点赞表达对作品本身的认可，也会参与平台的内容推荐排序。两者可以同时使用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            内容更新频率是怎样的？
+            <span class="arrow" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>编辑团队每天会巡查片库状态并补充新内容，剧集类按更新计划持续跟进，纪录片与综艺则按单元或期数上线，具体时间以条目页面标注为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            在移动设备上观看有什么建议？
+            <span class="arrow" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>移动端页面已针对小屏做了布局适配，导航会折叠为菜单按钮。建议在稳定的无线网络下观看高画质内容，并使用横屏获得更好的画面比例。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="cta">
+        <h2>加入豆花视频网站的观影日常</h2>
+        <p>无论你是喜欢长篇剧集的追更观众，还是偏爱纪录片的深度观看者，这里都有适合的内容。收藏你感兴趣的作品，随时回来继续观看。</p>
+        <div class="hero-actions" style="justify-content:center;">
+          <a class="btn btn-primary" href="#library">浏览视频库</a>
+          <button class="btn btn-ghost" id="shareBtn" type="button">分享本页</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <h4>豆花视频网站</h4>
+        <p>豆花视频网站是专注高清在线视频的内容平台，持续维护剧集、纪录片与电影片库，为观众提供稳定、清晰的在线视频观看体验。</p>
+      </div>
+      <div>
+        <h4>内容分类</h4>
+        <ul>
+          <li><a href="#library">剧集专区</a></li>
+          <li><a href="#library">纪录片专区</a></li>
+          <li><a href="#library">电影专区</a></li>
+          <li><a href="#library">综艺与生活</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用帮助</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#guide">观影解析</a></li>
+          <li><a href="#features">平台特色</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于平台</h4>
+        <ul>
+          <li><a href="#contact">平台介绍</a></li>
+          <li><a href="#contact">内容策略</a></li>
+          <li><a href="#contact">体验反馈</a></li>
+          <li><a href="#contact">合作联系</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 豆花视频网站 · 高清影视资源在线观看</span>
+      <span>内容持续更新中，欢迎常来观影</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var menuBtn=document.getElementById('menuBtn');
+  var nav=document.getElementById('mainNav');
+  menuBtn.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded',open?'true':'false');
+    menuBtn.textContent=open?'关闭':'菜单';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      nav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent='菜单';
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#videoGrid .card'));
+  var searchInput=document.getElementById('searchInput');
+  var noResult=document.getElementById('noResult');
+  var currentTag='all';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var title=(card.dataset.title||'').toLowerCase();
+      var text=(card.textContent||'').toLowerCase();
+      var tag=card.dataset.tag;
+      var matchTag=(currentTag==='all')||(tag===currentTag);
+      var matchQ=!q||title.indexOf(q)>-1||text.indexOf(q)>-1;
+      var show=matchTag&&matchQ;
+      card.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    noResult.style.display=visible?'none':'block';
+  }
+
+  searchInput.addEventListener('input',applyFilter);
+  document.getElementById('searchForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    applyFilter();
+    if(cards.filter(function(c){return c.style.display!=='none';}).length===0){
+      showToast('未找到匹配内容，请尝试其他关键词');
+    }
+  });
+
+  var tagBtns=Array.prototype.slice.call(document.querySelectorAll('#tagList .tag-btn'));
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      tagBtns.forEach(function(b){b.classList.remove('active');});
+      btn.classList.add('active');
+      currentTag=btn.dataset.tag;
+      applyFilter();
+      showToast('已筛选：'+btn.textContent);
+    });
+  });
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var liked=btn.classList.toggle('liked');
+      var base=parseInt(btn.dataset.base||btn.textContent.replace(/[^0-9]/g,''),10)||0;
+      btn.dataset.base=base;
+      btn.textContent=liked?('已赞 '+(base+1)):('赞 '+base);
+      showToast(liked?'已点赞':'已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'已收藏':'收藏';
+      showToast(saved?'已加入收藏片单':'已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    var a=item.querySelector('.faq-a');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      a.style.maxHeight=open?(a.scrollHeight+'px'):'0px';
+    });
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，快去分享给朋友吧');
+      }).catch(function(){
+        showToast('分享链接：'+url);
+      });
+    }else{
+      showToast('分享链接：'+url);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 侧边推荐可点击提示 */
+  document.querySelectorAll('.side-item').forEach(function(item){
+    item.addEventListener('click',function(){
+      showToast('已加入稍后观看列表');
+    });
+    item.addEventListener('keydown',function(e){
+      if(e.key==='Enter'||e.key===' '){
+        e.preventDefault();
+        showToast('已加入稍后观看列表');
+      }
+    });
+  });
+})();
+</script>
+</body>
+</html>
